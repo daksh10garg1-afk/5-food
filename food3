@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Cuisines</title>
+
+<style>
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    margin:0;
+    
+}
+
+.container{
+    width:95%;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#6d6f99;
+    font-style:italic;
+    font-size:52px;
+    margin-top:20px;
+}
+
+.intro{
+    background:#5f9ea0;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:15px;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+    color:#6d6f99;
+    font-weight:bold;
+    font-size:34px;
+}
+
+.section-title{
+    background:#fff18a;
+    color:#b13b2d;
+    text-align:center;
+    font-weight:bold;
+    font-size:34px;
+    padding:8px;
+    margin-top:20px;
+}
+
+.food-box{
+    background:#fdf5ff;
+    height:220px;
+    padding:12px;
+}
+
+.food-box img{
+    width:250px;
+    height:170px;
+    float:left;
+    margin-right:20px;
+}
+
+.food-box p{
+    font-size:15px;
+    line-height:25px;
+    color:#444;
+}
+
+footer{
+    background:#25293a;
+    color:white;
+    padding:15px;
+    margin-top:20px;
+}
+
+footer span{
+    color:#ff5d5d;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Indian Cuisines</h1>
+
+<div class="intro">
+The traditional food of India has been widely appreciated for its fabulous use of herbs and spices.
+Indian cuisine is known for its large assortment of dishes. The cooking style varies from region to
+region and is largely divided into South Indian & North Indian cuisine. India is quite famous for
+its diverse multi cuisine available in restaurants and hotels.
+</div>
+
+<ul>
+<li>BENGALI</li>
+<li>GUJARATI</li>
+<li>MUGHLAI</li>
+<li>PUNJABI</li>
+<li>SOUTH INDIAN</li>
+</ul>
+
+<div class="section-title">
+Bengali Food
+</div>
+
+<div class="food-box">
+
+<img src="bengali.jpg">
+
+<p>
+Bengali cuisine is appreciated for its fabulous use of panchphoron,
+a term used to refer to the five essential spices namely mustard,
+fenugreek seed, cumin seed, aniseed and black cumin seed.
+The speciality of Bengali food lies in the perfect blend of sweet
+and spicy flavours.
+</p>
+
+</div>
+
+<div class="section-title">
+Gujarati Food
+</div>
+
+<div class="food-box">
+
+<img src="gujarati.jpg">
+
+<p>
+Traditional Gujarati food is primarily vegetarian and has a high
+nutritional value. A Gujarati thali consists of many delicious
+dishes. Gujarati cuisine offers a wide variety of unique flavours
+and every dish has its own cooking style.
+</p>
+
+</div>
+
+<div class="section-title">
+Mughlai Food
+</div>
+
+<div class="food-box">
+
+<img src="mughlai.jpg">
+
+<p>
+Mughlai cuisine is one of the most popular cuisines whose origin
+dates back to the Mughal Empire. Rich curries, biryanis,
+kebabs and naan are among the most famous dishes.
+</p>
+
+</div>
+
+<div class="section-title">
+Punjabi Food
+</div>
+
+<div class="food-box">
+
+<img src="punjabi.jpg">
+
+<p>
+Punjabi cuisine has an enormous variety of mouth-watering
+vegetarian and non-vegetarian dishes. Punjabi food is enjoyed
+throughout India and is famous for its rich flavour and spices.
+</p>
+
+</div>
+
+<div class="section-title">
+South Indian Cuisine
+</div>
+
+<div class="food-box">
+
+<img src="south.jpg">
+
+<p>
+South Indian cuisine is known for its light and delicious dishes.
+Rice, lentils and coconut are commonly used to prepare famous
+foods such as dosa, idli, vada and uttapam.
+</p>
+
+</div>
+
+<footer>
+
+<p><span>Published By:</span> Author Name</p>
+
+<p><span>Date:</span> 25/04/2021</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
